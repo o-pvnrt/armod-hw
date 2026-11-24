@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ARMoD_EPS") (type "KiCad") (uri "${KIPRJMOD}/libs/ARMoD_EPS.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ba702079-9fd4-48cd-a809-ae88a32efb4f")
+	(paper "A4")
+	(title_block
+		(title "Electrical Power Supply")
+		(date "2026-11-24")
+		(rev "0")
+		(company "MIRMI @TUM")
+	)
+	(lib_symbols)
+)

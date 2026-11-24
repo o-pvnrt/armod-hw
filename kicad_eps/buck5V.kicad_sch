@@ -1,0 +1,60 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7394a73a-88ab-4674-9e8f-1a8e748ec3dd")
+	(paper "A4")
+	(title_block
+		(title "Electrical Power Supply")
+		(date "2026-11-24")
+		(rev "0")
+		(company "MIRMI @TUM")
+	)
+	(lib_symbols)
+	(sheet
+		(at 168.91 73.66)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "177c980b-47b6-412b-96b7-863da7d58e59")
+		(property "Sheetname" "LDO 3.3V - MCU"
+			(at 168.91 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LDO3.3V.kicad_sch"
+			(at 168.91 88.2146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_eps"
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/5fdca8ff-f461-4f6e-8e74-d6fc11f33043"
+					(page "7")
+				)
+			)
+		)
+	)
+)
