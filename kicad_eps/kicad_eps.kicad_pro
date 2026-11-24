@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0"
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -430,13 +430,25 @@
         "uuid": "5d613fa5-0559-4040-b1c4-625e4cb49ba3"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1-3",
     "variants": []
   },
   "sheets": [
     [
       "5d613fa5-0559-4040-b1c4-625e4cb49ba3",
       "kicad_eps"
+    ],
+    [
+      "9615d4d4-f1c3-438d-b45d-1ff45e5083e4",
+      "Power Input"
+    ],
+    [
+      "c1212119-d891-4d2c-a7c3-3b077fa7b56f",
+      "Battery Pack"
+    ],
+    [
+      "97787e21-530c-450f-ba1a-fd2b5a5b586d",
+      "Battery Charger"
     ],
     [
       "aa21435b-9524-4b89-a44e-7fe891113d7c",
@@ -457,22 +469,6 @@
     [
       "5fdca8ff-f461-4f6e-8e74-d6fc11f33043",
       "Buck 5V - MCU"
-    ],
-    [
-      "177c980b-47b6-412b-96b7-863da7d58e59",
-      "LDO 3.3V - MCU"
-    ],
-    [
-      "97787e21-530c-450f-ba1a-fd2b5a5b586d",
-      "Battery Charger"
-    ],
-    [
-      "9615d4d4-f1c3-438d-b45d-1ff45e5083e4",
-      "Power Input"
-    ],
-    [
-      "c1212119-d891-4d2c-a7c3-3b077fa7b56f",
-      "Battery Pack"
     ],
     [
       "177c980b-47b6-412b-96b7-863da7d58e59",
