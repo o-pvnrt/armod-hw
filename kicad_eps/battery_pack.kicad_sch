@@ -1041,31 +1041,31 @@
 		(at 58.42 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2ecd08c2-4d91-4eb8-84bc-9306408b384b")
+		(uuid "9d0ec201-2a58-45b3-a145-6b008d1ce765")
 	)
 	(junction
 		(at 91.44 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fb30952f-8dd0-4591-8bbb-38a31742ba7f")
+		(uuid "eb7d0360-c7b0-4c20-ab75-512c0504f8e8")
 	)
 	(junction
 		(at 114.3 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "37a7d8d2-942f-4d2e-b548-c21c8319d84a")
+		(uuid "1296dc1c-beca-4811-b137-bd41eadaa605")
 	)
 	(junction
 		(at 128.27 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f6e8dbe1-597c-4c8b-8624-004f14e7ab35")
+		(uuid "1c733c47-856b-44ea-853d-a05f40a3a714")
 	)
 	(junction
 		(at 137.16 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bda97196-1944-46bf-baa2-b539ffb4f2db")
+		(uuid "fa3509d1-274d-44e8-a313-7dee38506499")
 	)
 	(wire
 		(pts
@@ -1075,7 +1075,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dc5d8765-5c18-4bc7-8c6a-cbafe97b63b1")
+		(uuid "279eb534-8cfb-4f2e-b2c5-9e12f1dfb7a9")
 	)
 	(wire
 		(pts
@@ -1085,7 +1085,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ef6a7b46-30e6-4889-8fca-7d2daff09a6d")
+		(uuid "bbfd2168-527b-40b7-97d5-1710c36a2f55")
 	)
 	(wire
 		(pts
@@ -1095,7 +1095,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "76c28999-cb0f-471a-973b-23ec8239af21")
+		(uuid "9b6511fc-c230-40ad-9d48-b625ff4b2293")
 	)
 	(wire
 		(pts
@@ -1105,7 +1105,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "072389c6-eac1-478f-8ec7-ef53adb21d51")
+		(uuid "a1f3425a-c392-44b6-9ff6-dbf1ec91bdad")
 	)
 	(wire
 		(pts
@@ -1115,7 +1115,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1701077f-a2c0-47be-a45f-684800c4400b")
+		(uuid "a548ab4e-780c-4c51-bcab-3b9fe54a0965")
 	)
 	(wire
 		(pts
@@ -1125,7 +1125,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9c4b54b7-242d-4de2-8e3a-5ba90cb388c8")
+		(uuid "18e8d797-dadb-45fb-b692-2755a304a72d")
 	)
 	(wire
 		(pts
@@ -1135,7 +1135,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7da1409b-b78e-4b3c-90b3-656a8ed74e0d")
+		(uuid "68affba7-db77-41f2-9102-f2afb49a135d")
 	)
 	(wire
 		(pts
@@ -1145,7 +1145,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d08df3d-d0e9-4843-9721-8420f021003c")
+		(uuid "b923f5c8-35b3-4b8d-a9d4-726e112682da")
 	)
 	(wire
 		(pts
@@ -1155,7 +1155,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "38641680-cee8-4da5-8555-7c93cee30164")
+		(uuid "d637f1d8-57d0-45c7-b270-6b7a2f369454")
 	)
 	(wire
 		(pts
@@ -1165,7 +1165,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7b06818f-68bd-49c6-af98-09c500a068cd")
+		(uuid "70401ccc-c247-45d6-ade6-e075f48fa380")
 	)
 	(wire
 		(pts
@@ -1175,7 +1175,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ba3fa9e7-4826-4008-8aa8-277dfa35ddc2")
+		(uuid "1e309f94-ebed-4966-8e75-707d2af31440")
 	)
 	(wire
 		(pts
@@ -1185,7 +1185,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f87bc7fb-9b64-4fbd-ba04-b421a1960bf8")
+		(uuid "4fb3b420-2649-4180-bb9a-0e2a9c29bb5c")
 	)
 	(wire
 		(pts
@@ -1195,7 +1195,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30f26a75-99c0-441d-af6c-36d8ebddbd88")
+		(uuid "62007098-4396-4b03-bf36-b337442b719f")
 	)
 	(wire
 		(pts
@@ -1205,7 +1205,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f4a0267a-66dd-4554-9e35-fd21018cfbb0")
+		(uuid "c279aa81-780e-4f4d-a372-6af9e5920998")
 	)
 	(hierarchical_label "V_BAT"
 		(shape bidirectional)
@@ -1217,7 +1217,7 @@
 			)
 			(justify left)
 		)
-		(uuid "06fc383b-2dd6-43a8-a515-af36e622b2c0")
+		(uuid "6d383fd6-8f41-4898-8d9f-fd381a5e217c")
 	)
 	(hierarchical_label "BATSENS+"
 		(shape output)
@@ -1229,9 +1229,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c08287de-0dd0-46eb-88f1-3f18cb018cce")
+		(uuid "90a51c57-9cfb-4d23-93b8-a4f2759c4583")
 	)
-	(text "BATTERY PACK INTERFACE (2-Wire)\nPack: ANSMANN 2447-3035-60 (4S2P Li-Ion, 14.54V nom / 16.8V max, 5200 mAh)\n- Integrated BMS & cell balancing inside battery pack\n- 2-wire flying-lead connection (V_BAT+, GND) via 5.08mm Phoenix terminal block"
+	(text "BATTERY PACK INTERFACE (V_BAT + External NTC)\nPack: ANSMANN 2447-3035-60 (4S2P Li-Ion, 14.54V nom / 16.8V max, 5200 mAh)\n- Integrated BMS & cell balancing inside battery pack; power via 5.08mm Phoenix terminal block (J201)\n- External 10k NTC thermistor connects on Battery Charger sheet via JST-XH 2-pin header J301"
 		(exclude_from_sim no)
 		(at 27.94 27.94 0)
 		(effects
@@ -1240,7 +1240,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "a037e901-ad64-4325-a7f9-901283d8bc38")
+		(uuid "8aec581c-263e-42d9-b1cb-410dac78225d")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
@@ -1251,7 +1251,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "69ff4023-2ebf-4bdc-bdb4-6c83388486b7")
+		(uuid "5d1f3a90-3309-4ebd-9278-dbdd4aa6957c")
 		(property "Reference" "J201"
 			(at 44.45 63.5 0)
 			(effects (font (size 1.27 1.27)) (justify left))
@@ -1271,10 +1271,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "35758c11-f44a-4a85-bf88-8f435f1fb637")
+			(uuid "4d0bc947-7a37-418d-8f55-233f355fd9ae")
 		)
 		(pin "2"
-			(uuid "42dd346e-426c-4e83-83ca-3b7e067820ed")
+			(uuid "eb9dcb5b-8ffb-4562-9d0e-df3331a2af45")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1294,7 +1294,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "60b90234-22e8-426b-b1a0-7a6756a81999")
+		(uuid "9c09dc07-3703-4411-8744-cb34da9abbec")
 		(property "Reference" "#FLG0005"
 			(at 58.42 63.5 0)
 			(hide yes)
@@ -1315,7 +1315,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "f96547ca-cd28-4c08-8df0-2a4ac94ebfbb")
+			(uuid "e31ba339-6f53-4a8f-887d-aafa5c46ccfd")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1335,7 +1335,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d7940706-73e4-4340-8d79-7addf7c2e2bf")
+		(uuid "aa9b9c1d-18b6-4edb-847f-9298916bfa42")
 		(property "Reference" "#PWR0012"
 			(at 60.96 85.09 0)
 			(hide yes)
@@ -1356,7 +1356,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "bff7f57a-1655-4e7a-8daa-5a861a8befcd")
+			(uuid "da75c315-f158-4706-ad39-be89846cab28")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1376,7 +1376,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d35f25e5-4d1c-4786-829a-276afe3af166")
+		(uuid "4725197a-52f5-42e2-b9c8-6b3d0a4c946b")
 		(property "Reference" "F201"
 			(at 73.66 64.77 270)
 			(effects (font (size 1.27 1.27)))
@@ -1396,10 +1396,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "3f6ef756-3b26-4a6c-bd34-b5bce0a0184f")
+			(uuid "6eda0819-5e85-4491-9393-b9253cce1bec")
 		)
 		(pin "2"
-			(uuid "0b277612-c6f4-4279-9983-4ec870d5dde7")
+			(uuid "bfaacbc5-b5cc-494c-8c35-90ee01787009")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1419,7 +1419,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "aeb4ecef-ae0f-4120-97d1-4dd4dacdf17a")
+		(uuid "05c5b78e-c5ea-44ee-af46-7d18e03cb401")
 		(property "Reference" "D201"
 			(at 93.98 80.01 90)
 			(effects (font (size 1.27 1.27)) (justify left))
@@ -1439,10 +1439,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "c9ec5695-fbbd-4ccb-b5c1-0bcbe9dcf406")
+			(uuid "240a662b-2916-4e04-96f7-f477ecd7cba2")
 		)
 		(pin "2"
-			(uuid "a13d8b61-a775-49ab-806f-6e0b9e855e1c")
+			(uuid "608306f3-5748-476b-9d11-cf42284badaa")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1462,7 +1462,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a6bac2c8-cf36-4efa-9ddb-d975227bd3e5")
+		(uuid "a95601de-7e15-42a9-92d3-f569d2c120d3")
 		(property "Reference" "#PWR0013"
 			(at 91.44 92.71 0)
 			(hide yes)
@@ -1483,7 +1483,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "8f83eb53-3964-4927-9d4a-80f58655fee9")
+			(uuid "3af29cac-e4e3-4e90-bb44-dc170033364b")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1503,7 +1503,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fcf2973f-a371-4e4d-8fdf-2998c0fe07a4")
+		(uuid "2dc02f7a-6b46-498f-af46-7d454b0c15e8")
 		(property "Reference" "C201"
 			(at 116.84 80.01 0)
 			(effects (font (size 1.27 1.27)) (justify left))
@@ -1523,10 +1523,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "15d7b201-55aa-4292-969a-e4a64f7f212e")
+			(uuid "06a228e4-d7cc-4daa-84e8-3912c0663294")
 		)
 		(pin "2"
-			(uuid "db7f46e7-4d82-4f41-a787-498231161660")
+			(uuid "7ac28ccb-4005-4fa8-b649-7af464520322")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1546,7 +1546,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "afd514de-ffe1-45ec-919a-2a6be19dcb3d")
+		(uuid "ebe3fbf0-8a47-4199-aa6b-3f0dc9d09f9e")
 		(property "Reference" "#PWR0014"
 			(at 114.3 92.71 0)
 			(hide yes)
@@ -1567,7 +1567,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "e5279cb7-a13d-4c88-8dc0-47ff0e0df900")
+			(uuid "02ef365e-8fb6-4b45-aa7b-65c3a87701eb")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1587,7 +1587,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "824ce63a-5c2c-40f1-86b8-a0b3114bfdf1")
+		(uuid "329285ea-bb1c-4bab-80c0-c79a02f872ff")
 		(property "Reference" "#FLG0006"
 			(at 128.27 62.23 0)
 			(hide yes)
@@ -1608,7 +1608,7 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "cb70e43a-ad2c-4d9e-be1f-c0543fc0726d")
+			(uuid "610ec199-ef21-4611-aa10-bb7ad0ca833d")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1628,7 +1628,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "51e6d121-7334-4b22-885e-d2c849ff879a")
+		(uuid "85122c32-db16-4d3e-9a6c-f37a99c3a830")
 		(property "Reference" "NT201"
 			(at 139.7 78.74 90)
 			(effects (font (size 1.27 1.27)) (justify left))
@@ -1648,10 +1648,10 @@
 			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
-			(uuid "7711291b-2f27-40fb-acc9-4912dfab860d")
+			(uuid "746d51d6-2670-4fb4-81b7-87f8e1c39b59")
 		)
 		(pin "2"
-			(uuid "5347ee64-8805-4743-8846-afa67dbbe90b")
+			(uuid "b85cd91b-3dcd-422c-8f3b-b0a5dc9afd7c")
 		)
 		(instances
 			(project "kicad_eps"
