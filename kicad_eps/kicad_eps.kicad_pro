@@ -559,59 +559,7 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {
-      "+3V3": [
-        "Power_Logic"
-      ],
-      "/Battery Charger/V_BAT": [
-        "Power"
-      ],
-      "/Battery Charger/V_IN": [
-        "Power"
-      ],
-      "/V_MCU": [
-        "Power_Logic"
-      ],
-      "/V_MCU_5V": [
-        "Power"
-      ],
-      "/V_SBC_P": [
-        "Power"
-      ],
-      "/V_SERVO_A1": [
-        "Power"
-      ],
-      "/V_SERVO_A2": [
-        "Power"
-      ],
-      "/V_SERVO_N": [
-        "Power"
-      ],
-      "/V_SYS": [
-        "Power"
-      ],
-      "GND": [
-        "Power"
-      ],
-      "Net-(C306-Pad2)": [
-        "Power"
-      ],
-      "Net-(D101-A1)": [
-        "Power"
-      ],
-      "Net-(F101-Pad1)": [
-        "Power"
-      ],
-      "Net-(J201-Pin_1)": [
-        "Power"
-      ],
-      "Net-(Q301-D)": [
-        "Power"
-      ],
-      "Net-(U301-CSP)": [
-        "Power"
-      ]
-    },
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -755,7 +703,7 @@
         "uuid": "5d613fa5-0559-4040-b1c4-625e4cb49ba3"
       }
     ],
-    "used_designators": "U1-3",
+    "used_designators": "J7,R2-3,R607-609,R808-809,U1-3",
     "variants": []
   },
   "sheets": [
