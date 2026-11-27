@@ -324,7 +324,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS"
+		(symbol "Device:D_Schottky"
 			(pin_numbers
 				(hide yes)
 			)
@@ -347,7 +347,7 @@
 					)
 				)
 			)
-			(property "Value" "D_TVS"
+			(property "Value" "D_Schottky"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -379,7 +379,7 @@
 					)
 				)
 			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(property "Description" "Schottky diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -390,7 +390,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode TVS thyrector"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -412,10 +412,10 @@
 					)
 				)
 			)
-			(symbol "D_TVS_0_1"
+			(symbol "D_Schottky_0_1"
 				(polyline
 					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -427,7 +427,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -450,11 +450,11 @@
 					)
 				)
 			)
-			(symbol "D_TVS_1_1"
+			(symbol "D_Schottky_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name "A1"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -472,7 +472,7 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name "A2"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1015,17 +1015,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "BATTERY PACK INTERFACE (V_BAT + External NTC)\nPack: ANSMANN 2447-3035-60 (4S2P Li-Ion, 14.54V nom / 16.8V max, 5200 mAh)\n- Integrated BMS & cell balancing inside battery pack; power via 5.08mm Phoenix terminal block (J201)\n- External 10k NTC thermistor connects on Battery Charger sheet via JST-XH 2-pin header J301"
-		(exclude_from_sim no)
-		(at 27.94 27.94 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left top)
-		)
-		(uuid "8aec581c-263e-42d9-b1cb-410dac78225d")
-	)
 	(junction
 		(at 114.3 71.12)
 		(diameter 0)
@@ -1039,7 +1028,7 @@
 		(uuid "1c733c47-856b-44ea-853d-a05f40a3a714")
 	)
 	(junction
-		(at 58.42 71.12)
+		(at 64.77 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d0ec201-2a58-45b3-a145-6b008d1ce765")
@@ -1158,7 +1147,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 71.12) (xy 58.42 67.31)
+			(xy 64.77 71.12) (xy 64.77 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1209,7 +1198,7 @@
 		(uuid "90a51c57-9cfb-4d23-93b8-a4f2759c4583")
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
+		(lib_id "Device:D_Schottky")
 		(at 91.44 81.28 270)
 		(unit 1)
 		(body_style 1)
@@ -1219,9 +1208,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "05c5b78e-c5ea-44ee-af46-7d18e03cb401")
+		(uuid "217fede7-fd66-4aa1-b6b4-bbfb5c5714cc")
 		(property "Reference" "D201"
-			(at 93.98 80.01 90)
+			(at 93.98 79.6924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1231,8 +1220,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ20CA"
-			(at 93.98 82.55 90)
+		(property "Value" "SMBJ20A"
+			(at 93.98 82.2324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1242,7 +1231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMB"
+		(property "Footprint" ""
 			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1264,8 +1253,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 91.44 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1275,10 +1265,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "240a662b-2916-4e04-96f7-f477ecd7cba2")
+			(uuid "2f8ffefd-044a-4c7e-9ef6-3010a2b2cf54")
 		)
 		(pin "2"
-			(uuid "608306f3-5748-476b-9d11-cf42284badaa")
+			(uuid "caa1da24-7761-4660-8d24-d07f70ae8ac2")
 		)
 		(instances
 			(project "kicad_eps"
@@ -1302,7 +1292,7 @@
 		(fields_autoplaced yes)
 		(uuid "2dc02f7a-6b46-498f-af46-7d454b0c15e8")
 		(property "Reference" "C201"
-			(at 116.84 80.01 0)
+			(at 118.11 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1312,8 +1302,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 50V"
-			(at 116.84 82.55 0)
+		(property "Value" "10uF"
+			(at 118.11 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1380,7 +1370,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "329285ea-bb1c-4bab-80c0-c79a02f872ff")
 		(property "Reference" "#FLG0006"
 			(at 128.27 62.23 0)
@@ -1395,7 +1384,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 128.27 63.5 0)
+			(at 124.46 61.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1692,7 +1681,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 58.42 67.31 0)
+		(at 64.77 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1700,10 +1689,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9c09dc07-3703-4411-8744-cb34da9abbec")
 		(property "Reference" "#FLG0005"
-			(at 58.42 63.5 0)
+			(at 64.77 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1715,7 +1703,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 58.42 64.77 0)
+			(at 61.722 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1726,7 +1714,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +1725,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1748,7 +1736,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
