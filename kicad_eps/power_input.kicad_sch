@@ -1069,183 +1069,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_Schottky"
 			(pin_numbers
 				(hide yes)
@@ -2101,17 +1924,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "POWER INPUT PROTECTION (24V DC Barrel Input)\nLM74800-Q1 Ideal Diode + OVP + Reverse Polarity Protection\n- UVLO Rising: 19.86V, Falling: 18.30V (R101=73.2k, R102=4.75k)\n- OVP Cutoff: 27.15V, Recovery: 24.92V (R103=100k, R104=4.75k)\n- NOTE: Pin 13 (RTN) MUST remain floating (NC) per datasheet 10.4"
-		(exclude_from_sim no)
-		(at 25.4 22.86 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left top)
-		)
-		(uuid "bac4d43a-4f12-43ca-aade-8cfaa9c9758b")
-	)
 	(junction
 		(at 81.28 134.62)
 		(diameter 0)
@@ -2149,12 +1961,6 @@
 		(uuid "3ef44811-dbaf-485b-b57d-723a632da5ed")
 	)
 	(junction
-		(at 226.06 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "52bf58e4-8db6-4d78-a1a2-9d31cc4c2364")
-	)
-	(junction
 		(at 43.18 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2167,7 +1973,7 @@
 		(uuid "5a9dfdf9-a042-4501-94b7-29a85c948c34")
 	)
 	(junction
-		(at 177.8 60.96)
+		(at 179.07 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fee23dc-c571-48d8-be47-cbdd6b061eb3")
@@ -2215,7 +2021,7 @@
 		(uuid "d941956f-334f-4064-994e-55df8f173939")
 	)
 	(junction
-		(at 160.02 132.08)
+		(at 165.1 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e227ae65-9fc6-4d2e-8e1f-2e64108e26f9")
@@ -2248,7 +2054,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 132.08) (xy 160.02 134.62)
+			(xy 165.1 132.08) (xy 165.1 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2338,7 +2144,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 142.24) (xy 160.02 148.59)
+			(xy 165.1 140.97) (xy 165.1 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2378,7 +2184,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 134.62) (xy 156.21 134.62)
+			(xy 149.86 134.62) (xy 151.13 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2468,7 +2274,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 114.3) (xy 153.67 114.3)
+			(xy 149.86 114.3) (xy 151.13 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2508,7 +2314,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 60.96) (xy 177.8 139.7)
+			(xy 179.07 60.96) (xy 179.07 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2588,16 +2394,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 60.96) (xy 226.06 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9eb2cde2-71cc-4123-897c-0c0e2afebdb4")
-	)
-	(wire
-		(pts
 			(xy 121.92 53.34) (xy 121.92 49.53)
 		)
 		(stroke
@@ -2638,7 +2434,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 132.08) (xy 160.02 132.08)
+			(xy 157.48 132.08) (xy 168.91 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2738,26 +2534,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 132.08) (xy 168.91 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2039d77-7efb-4628-84f8-987dc1878b74")
-	)
-	(wire
-		(pts
-			(xy 226.06 74.93) (xy 226.06 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f46e28d0-ee82-4847-9f11-88d312e49738")
-	)
-	(wire
-		(pts
 			(xy 185.42 60.96) (xy 185.42 67.31)
 		)
 		(stroke
@@ -2798,7 +2574,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 139.7) (xy 149.86 139.7)
+			(xy 179.07 139.7) (xy 149.86 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2837,7 +2613,7 @@
 		(uuid "03ea1338-3de3-4612-b6f1-d3377de3ad36")
 	)
 	(label "DGATE"
-		(at 153.67 114.3 0)
+		(at 151.13 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2857,7 +2633,7 @@
 		(uuid "9538c347-4751-48d7-8ead-4fb84602a6ca")
 	)
 	(label "HGATE"
-		(at 156.21 134.62 0)
+		(at 151.13 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2956,84 +2732,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 226.06 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2475fb76-5bdc-4fd1-a432-a393d52da84e")
-		(property "Reference" "#PWR0011"
-			(at 226.06 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.06 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "17c98577-1d8b-4d15-b6a3-e9952eab6b59")
-		)
-		(instances
-			(project "kicad_eps"
-				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9615d4d4-f1c3-438d-b45d-1ff45e5083e4"
-					(reference "#PWR0011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 165.1 78.74 0)
 		(unit 1)
@@ -3046,7 +2744,7 @@
 		(fields_autoplaced yes)
 		(uuid "295af29a-96d7-46ec-881a-fe9664cb4686")
 		(property "Reference" "R105"
-			(at 167.64 77.47 0)
+			(at 167.64 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3056,8 +2754,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R 1%"
-			(at 167.64 80.01 0)
+		(property "Value" "100R"
+			(at 167.64 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3205,25 +2903,25 @@
 		(fields_autoplaced yes)
 		(uuid "2e9c115b-1930-4030-9f52-e83b3ce4920f")
 		(property "Reference" "R101"
-			(at 78.74 125.73 0)
+			(at 83.82 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "73.2k 1%"
-			(at 78.74 128.27 0)
+		(property "Value" "150k"
+			(at 83.82 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3283,7 +2981,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2f1e62f0-b5c0-4ad3-9bf8-4cf76409f011")
 		(property "Reference" "#FLG0003"
 			(at 76.2 52.07 0)
@@ -3298,7 +2995,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 76.2 53.34 0)
+			(at 72.136 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3365,7 +3062,7 @@
 		(fields_autoplaced yes)
 		(uuid "4cfb9b24-8a34-425d-9916-2bfd0488649f")
 		(property "Reference" "C101"
-			(at 85.09 69.85 0)
+			(at 86.36 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3375,8 +3072,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 100V"
-			(at 85.09 72.39 0)
+		(property "Value" "100nF"
+			(at 86.36 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3506,87 +3203,6 @@
 			(project "kicad_eps"
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9615d4d4-f1c3-438d-b45d-1ff45e5083e4"
 					(reference "#PWR0008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 226.06 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "561fe35d-e2f6-4d9c-b019-d9907c21292d")
-		(property "Reference" "C106"
-			(at 228.6 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF 50V"
-			(at 228.6 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
-			(at 226.06 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd5e5dea-fbb0-4292-b9dc-7123a4996b45")
-		)
-		(pin "2"
-			(uuid "80a8eb8f-4afb-406c-8170-d570cab18bdc")
-		)
-		(instances
-			(project "kicad_eps"
-				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9615d4d4-f1c3-438d-b45d-1ff45e5083e4"
-					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -3963,7 +3579,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7ed72dab-bd75-4ac5-91b2-ac75b712f61f")
 		(property "Reference" "#FLG0002"
 			(at 54.61 64.77 0)
@@ -3978,7 +3593,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 54.61 66.04 0)
+			(at 51.816 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4045,25 +3660,25 @@
 		(fields_autoplaced yes)
 		(uuid "7f227753-07b6-4bb7-9e31-e10bac08cc31")
 		(property "Reference" "R104"
-			(at 101.6 139.7 0)
+			(at 106.68 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "4.75k 1%"
-			(at 101.6 142.24 0)
+		(property "Value" "4.64k"
+			(at 106.68 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4193,7 +3808,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 160.02 138.43 0)
+		(at 165.1 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4204,7 +3819,7 @@
 		(fields_autoplaced yes)
 		(uuid "879a75ff-6928-4891-990f-914349319967")
 		(property "Reference" "C103"
-			(at 162.56 137.16 0)
+			(at 168.91 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4214,8 +3829,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 100V"
-			(at 162.56 139.7 0)
+		(property "Value" "100nF"
+			(at 168.91 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4226,7 +3841,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 160.02 138.43 0)
+			(at 165.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +3852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 138.43 0)
+			(at 165.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4248,7 +3863,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 138.43 0)
+			(at 165.1 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4282,7 +3897,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "89c8ed11-6426-4db1-bdaf-2f7bac15491c")
 		(property "Reference" "#FLG0004"
 			(at 170.18 52.07 0)
@@ -4297,7 +3911,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 170.18 53.34 0)
+			(at 166.37 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4520,7 +4134,7 @@
 		(fields_autoplaced yes)
 		(uuid "96bd20de-fb58-4cff-85af-d3b4ebc390c7")
 		(property "Reference" "D101"
-			(at 68.58 69.85 90)
+			(at 68.58 69.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4531,7 +4145,7 @@
 			)
 		)
 		(property "Value" "SMBJ30CA"
-			(at 68.58 72.39 90)
+			(at 68.58 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4679,7 +4293,7 @@
 		(fields_autoplaced yes)
 		(uuid "bcf6ea3d-14fe-4410-b50e-cb254722472e")
 		(property "Reference" "C105"
-			(at 208.28 69.85 0)
+			(at 209.55 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4689,8 +4303,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 100V"
-			(at 208.28 72.39 0)
+		(property "Value" "100nF"
+			(at 209.55 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4760,25 +4374,25 @@
 		(fields_autoplaced yes)
 		(uuid "c49a1569-ce12-4304-bba7-6edde2ba899b")
 		(property "Reference" "R102"
-			(at 78.74 140.97 0)
+			(at 83.82 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "4.75k 1%"
-			(at 78.74 143.51 0)
+		(property "Value" "10k"
+			(at 83.82 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4919,7 +4533,7 @@
 		(fields_autoplaced yes)
 		(uuid "ce537eaa-2f40-4c55-bc2a-782a4be8f696")
 		(property "Reference" "C104"
-			(at 167.64 87.63 0)
+			(at 168.91 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4929,8 +4543,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22nF 50V"
-			(at 167.64 90.17 0)
+		(property "Value" "22nF"
+			(at 168.91 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,7 +4603,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 148.59 0)
+		(at 165.1 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5000,7 +4614,7 @@
 		(fields_autoplaced yes)
 		(uuid "daa8ea2a-d690-4419-8fc5-a5eb9be89194")
 		(property "Reference" "#PWR0006"
-			(at 160.02 152.4 0)
+			(at 165.1 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5012,7 +4626,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 152.4 0)
+			(at 165.1 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5022,7 +4636,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 148.59 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5033,7 +4647,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 148.59 0)
+			(at 165.1 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5044,7 +4658,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 148.59 0)
+			(at 165.1 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5157,7 +4771,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec5725dd-75ae-4c20-a716-b1762297bce7")
 		(property "Reference" "C102"
-			(at 171.45 127 0)
+			(at 172.72 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5167,8 +4781,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 100V"
-			(at 171.45 129.54 0)
+		(property "Value" "100nF"
+			(at 172.72 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5322,25 +4936,25 @@
 		(fields_autoplaced yes)
 		(uuid "f881a9f4-93c5-4a5f-af52-f33ee3f37b9c")
 		(property "Reference" "R103"
-			(at 101.6 127 0)
+			(at 106.68 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "100k 1%"
-			(at 101.6 129.54 0)
+		(property "Value" "100k"
+			(at 106.68 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5400,7 +5014,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f9b7f838-ec80-4fe0-93a0-3ec78548daa3")
 		(property "Reference" "#FLG0001"
 			(at 43.18 52.07 0)
@@ -5415,7 +5028,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 43.18 53.34 0)
+			(at 43.688 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

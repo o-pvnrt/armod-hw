@@ -2426,7 +2426,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 220.98) (xy 208.28 220.98)
+			(xy 193.04 220.98) (xy 208.28 220.98)
 		)
 		(stroke
 			(width 0)
@@ -4343,25 +4343,25 @@
 		(fields_autoplaced yes)
 		(uuid "9ab60912-98d0-41ac-a14d-24861d21a72d")
 		(property "Reference" "R1"
-			(at 163.83 187.96 0)
+			(at 170.18 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "10.0k 1%"
-			(at 163.83 190.5 0)
+		(property "Value" "10k"
+			(at 170.18 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4413,7 +4413,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 195.58 220.98 270)
+		(at 193.04 220.98 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4424,7 +4424,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c79d322-df34-4cf2-9ae5-e304e319071c")
 		(property "Reference" "TP1"
-			(at 193.04 219.71 90)
+			(at 190.5 219.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4435,7 +4435,7 @@
 			)
 		)
 		(property "Value" "AUTO_EN"
-			(at 193.04 222.25 90)
+			(at 190.5 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4446,7 +4446,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 195.58 220.98 0)
+			(at 193.04 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4457,7 +4457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 220.98 0)
+			(at 193.04 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4468,7 +4468,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 220.98 0)
+			(at 193.04 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

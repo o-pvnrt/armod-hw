@@ -1172,17 +1172,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "SYNCHRONOUS BUCK CONVERTER 6.0V @ 6A (TPS56637RPAR)\n- Shared subsheet for Arm 1, Arm 2, and Neck Servo Rails (V_SERVO_A1, V_SERVO_A2, V_SERVO_N)\n- VOUT = 0.6V * (1 + 180k / 20.0k) = 6.000V | MODE = 0R to GND (Eco-mode)\n- EN held OFF by default via 100k pull-down until driven HIGH by STM32 MCU"
-		(exclude_from_sim no)
-		(at 22.86 20.32 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left top)
-		)
-		(uuid "2a55cdd6-508a-407d-83c0-fe7c0fc54c24")
-	)
 	(junction
 		(at 198.12 91.44)
 		(diameter 0)
@@ -1212,6 +1201,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "317d08e1-2797-42d1-9418-079d7e524594")
+	)
+	(junction
+		(at 271.78 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53be6051-d0db-4ccb-b9f8-a27ce47ffbbc")
 	)
 	(junction
 		(at 209.55 91.44)
@@ -1503,6 +1498,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 91.44) (xy 271.78 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956bbe49-772c-422b-b256-0f4bc33b623c")
+	)
+	(wire
+		(pts
 			(xy 40.64 83.82) (xy 40.64 90.17)
 		)
 		(stroke
@@ -1530,6 +1535,16 @@
 			(type default)
 		)
 		(uuid "ad097db0-794a-46c4-8c45-fafd7a8b2817")
+	)
+	(wire
+		(pts
+			(xy 271.78 105.41) (xy 271.78 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0741a50-019b-4d7e-b2b3-d31524493ca7")
 	)
 	(wire
 		(pts
@@ -1623,7 +1638,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 91.44) (xy 274.32 91.44)
+			(xy 189.23 91.44) (xy 271.78 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1650,6 +1665,16 @@
 			(type default)
 		)
 		(uuid "d689144c-519e-4ae2-b6a2-d21081164b56")
+	)
+	(wire
+		(pts
+			(xy 271.78 91.44) (xy 274.32 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc624c2c-4f24-4468-9840-8e8e68078fda")
 	)
 	(wire
 		(pts
@@ -1854,7 +1879,7 @@
 		(fields_autoplaced yes)
 		(uuid "025aff6a-d9b8-41ef-b6fe-6e5123d082d0")
 		(property "Reference" "R406"
-			(at 170.18 125.73 0)
+			(at 170.18 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1864,8 +1889,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k 1%"
-			(at 170.18 128.27 0)
+		(property "Value" "100k"
+			(at 170.18 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1943,25 +1968,25 @@
 		(fields_autoplaced yes)
 		(uuid "0f3c1a8b-074a-481a-b6ab-c80f5b7fbb31")
 		(property "Reference" "R401"
-			(at 101.6 97.79 0)
+			(at 106.68 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "100k 1%"
-			(at 101.6 100.33 0)
+		(property "Value" "100k"
+			(at 106.68 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -2230,7 +2255,7 @@
 		(dnp no)
 		(uuid "2df6c3e1-53c0-4c14-8fe2-f2a8b8aa9846")
 		(property "Reference" "L401"
-			(at 193.294 84.328 90)
+			(at 186.436 84.582 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2240,7 +2265,7 @@
 			)
 		)
 		(property "Value" "5.6uH (IHLP3232)"
-			(at 193.548 87.376 90)
+			(at 186.69 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2655,6 +2680,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 271.78 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "8cfd6510-6ad1-42b0-a96c-1a9494788dcc")
+		(property "Reference" "C609"
+			(at 275.59 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 275.59 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 271.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd45e78b-ec45-4f9d-bc7d-0686e6d7d214")
+		)
+		(pin "2"
+			(uuid "c7c7ed7d-1304-4148-b305-9be3a7bed635")
+		)
+		(instances
+			(project "kicad_eps"
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/57169fee-3d4f-4a3f-84e2-c6c583b7d77a"
+					(reference "C611")
+					(unit 1)
+				)
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/aa21435b-9524-4b89-a44e-7fe891113d7c"
+					(reference "C609")
+					(unit 1)
+				)
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/feeb320d-56ee-4e6e-9fd1-aa221b862995"
+					(reference "C610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 220.98 86.36 0)
 		(unit 1)
@@ -2735,6 +2849,92 @@
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/feeb320d-56ee-4e6e-9fd1-aa221b862995"
 					(reference "#FLG0009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 271.78 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f924ad5-4caa-4e2c-ad07-8426b32ee62b")
+		(property "Reference" "#PWR0108"
+			(at 271.78 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26a850df-fcb1-47fe-8494-584a38676e46")
+		)
+		(instances
+			(project "kicad_eps"
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/57169fee-3d4f-4a3f-84e2-c6c583b7d77a"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/aa21435b-9524-4b89-a44e-7fe891113d7c"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/feeb320d-56ee-4e6e-9fd1-aa221b862995"
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -2840,25 +3040,25 @@
 		(fields_autoplaced yes)
 		(uuid "a72c53e3-c2e7-49a2-83c1-42482954a4ef")
 		(property "Reference" "R403"
-			(at 195.58 102.87 0)
+			(at 200.66 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "180k 1%"
-			(at 195.58 105.41 0)
+		(property "Value" "180k"
+			(at 200.66 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -2929,25 +3129,25 @@
 		(fields_autoplaced yes)
 		(uuid "a9ddd2a1-6d1e-461c-ba97-6436c2764048")
 		(property "Reference" "R404"
-			(at 195.58 118.11 0)
+			(at 200.66 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "20.0k 1%"
-			(at 195.58 120.65 0)
+		(property "Value" "20k"
+			(at 200.66 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -3104,7 +3304,7 @@
 		(fields_autoplaced yes)
 		(uuid "c3343308-5beb-4ee0-b0ec-fa524069d9a5")
 		(property "Reference" "R405"
-			(at 212.09 97.79 0)
+			(at 212.09 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3114,8 +3314,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20.0k 1%"
-			(at 212.09 100.33 0)
+		(property "Value" "20k"
+			(at 212.09 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4150,7 +4350,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "fbcf6187-ba8a-43f2-bfad-196980cf87e6")
 		(property "Reference" "C407"

@@ -1015,17 +1015,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "BATTERY PACK INTERFACE (V_BAT + External NTC)\nPack: ANSMANN 2447-3035-60 (4S2P Li-Ion, 14.54V nom / 16.8V max, 5200 mAh)\n- Integrated BMS & cell balancing inside battery pack; power via 5.08mm Phoenix terminal block (J201)\n- External 10k NTC thermistor connects on Battery Charger sheet via JST-XH 2-pin header J301"
-		(exclude_from_sim no)
-		(at 27.94 27.94 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left top)
-		)
-		(uuid "8aec581c-263e-42d9-b1cb-410dac78225d")
-	)
 	(junction
 		(at 114.3 71.12)
 		(diameter 0)
@@ -1039,7 +1028,7 @@
 		(uuid "1c733c47-856b-44ea-853d-a05f40a3a714")
 	)
 	(junction
-		(at 58.42 71.12)
+		(at 64.77 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d0ec201-2a58-45b3-a145-6b008d1ce765")
@@ -1158,7 +1147,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 71.12) (xy 58.42 67.31)
+			(xy 64.77 71.12) (xy 64.77 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1302,7 +1291,7 @@
 		(fields_autoplaced yes)
 		(uuid "2dc02f7a-6b46-498f-af46-7d454b0c15e8")
 		(property "Reference" "C201"
-			(at 116.84 80.01 0)
+			(at 118.11 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1312,8 +1301,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 50V"
-			(at 116.84 82.55 0)
+		(property "Value" "10uF"
+			(at 118.11 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1380,7 +1369,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "329285ea-bb1c-4bab-80c0-c79a02f872ff")
 		(property "Reference" "#FLG0006"
 			(at 128.27 62.23 0)
@@ -1395,7 +1383,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 128.27 63.5 0)
+			(at 124.46 61.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1692,7 +1680,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 58.42 67.31 0)
+		(at 64.77 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1700,10 +1688,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9c09dc07-3703-4411-8744-cb34da9abbec")
 		(property "Reference" "#FLG0005"
-			(at 58.42 63.5 0)
+			(at 64.77 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1715,7 +1702,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 58.42 64.77 0)
+			(at 61.722 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1726,7 +1713,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +1724,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1748,7 +1735,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 67.31 0)
+			(at 64.77 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
