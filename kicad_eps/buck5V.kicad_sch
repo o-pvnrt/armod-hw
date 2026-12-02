@@ -2625,7 +2625,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2c33969c-8324-44e2-b978-aee636e49e99")
-		(property "Reference" "C809"
+		(property "Reference" "C709"
 			(at 274.32 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2688,11 +2688,11 @@
 		(instances
 			(project "kicad_eps"
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/5fdca8ff-f461-4f6e-8e74-d6fc11f33043"
-					(reference "C808")
+					(reference "C809")
 					(unit 1)
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9acc85dc-59a5-4563-855d-d7a9ef5db8d3"
-					(reference "C809")
+					(reference "C709")
 					(unit 1)
 				)
 			)
@@ -4438,7 +4438,7 @@
 		(instances
 			(project "kicad_eps"
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/5fdca8ff-f461-4f6e-8e74-d6fc11f33043"
-					(reference "C810")
+					(reference "C808")
 					(unit 1)
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9acc85dc-59a5-4563-855d-d7a9ef5db8d3"
