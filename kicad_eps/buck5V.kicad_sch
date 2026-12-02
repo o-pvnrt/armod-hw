@@ -1846,10 +1846,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "021abee6-bfac-4159-8b50-7db18521f9ca")
 		(property "Reference" "U701"
-			(at 132.08 73.66 0)
+			(at 128.27 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1860,7 +1859,7 @@
 			)
 		)
 		(property "Value" "TPS56637RPAR"
-			(at 132.08 76.2 0)
+			(at 128.27 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

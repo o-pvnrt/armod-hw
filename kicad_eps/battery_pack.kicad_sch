@@ -1231,7 +1231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 91.44 81.28 0)
 			(hide yes)
 			(show_name no)
