@@ -1,0 +1,17 @@
+(version 1)
+
+# Multi-CB Basic Design Rules (V 2.7 - 03.2025)
+# Configuration: Standard production, 4L-01 (1.6 mm), 35 um copper, Green solder mask
+
+# Rule A, B, C: Component holes (PTH) require a circular annular ring 25 um larger
+# than standard vias (100 um + 25 um = 125 um).
+(rule "Multi-CB: Component hole (PTH) min annular ring"
+	(constraint annular_width (min 0.125mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+)
+
+# Rule K: Minimum clearance between conductors/pads and vias is 200 um (0.2 mm).
+(rule "Multi-CB: Conductor or pad to via clearance"
+	(constraint clearance (min 0.2mm))
+	(condition "A.Type == 'Via'")
+)
