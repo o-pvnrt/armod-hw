@@ -2038,7 +2038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05713a1c-93cb-4200-a260-4c24e9015455")
-		(property "Reference" "R808"
+		(property "Reference" "R708"
 			(at 161.29 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2103,7 +2103,7 @@
 					(unit 1)
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/9acc85dc-59a5-4563-855d-d7a9ef5db8d3"
-					(reference "R808")
+					(reference "R708")
 					(unit 1)
 				)
 			)
