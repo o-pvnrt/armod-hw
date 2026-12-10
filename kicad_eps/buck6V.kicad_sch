@@ -2691,7 +2691,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "8cfd6510-6ad1-42b0-a96c-1a9494788dcc")
-		(property "Reference" "C609"
+		(property "Reference" "C409"
 			(at 275.59 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2754,15 +2754,15 @@
 		(instances
 			(project "kicad_eps"
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/57169fee-3d4f-4a3f-84e2-c6c583b7d77a"
-					(reference "C611")
-					(unit 1)
-				)
-				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/aa21435b-9524-4b89-a44e-7fe891113d7c"
 					(reference "C609")
 					(unit 1)
 				)
+				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/aa21435b-9524-4b89-a44e-7fe891113d7c"
+					(reference "C409")
+					(unit 1)
+				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/feeb320d-56ee-4e6e-9fd1-aa221b862995"
-					(reference "C610")
+					(reference "C509")
 					(unit 1)
 				)
 			)
@@ -2952,7 +2952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1537e56-5b5b-4c79-bb33-141d5a3c1416")
-		(property "Reference" "R607"
+		(property "Reference" "R407"
 			(at 161.29 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3017,11 +3017,11 @@
 					(unit 1)
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/aa21435b-9524-4b89-a44e-7fe891113d7c"
-					(reference "R607")
+					(reference "R407")
 					(unit 1)
 				)
 				(path "/5d613fa5-0559-4040-b1c4-625e4cb49ba3/feeb320d-56ee-4e6e-9fd1-aa221b862995"
-					(reference "R608")
+					(reference "R508")
 					(unit 1)
 				)
 			)

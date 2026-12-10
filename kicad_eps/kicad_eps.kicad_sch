@@ -4157,7 +4157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "ARMoD_EPS:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_DFM"
 			(at 317.5 165.1 0)
 			(hide yes)
 			(show_name no)
